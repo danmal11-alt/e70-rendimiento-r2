@@ -47,4 +47,4 @@ python3 -m http.server
 
 Luego abre http://localhost:8000.
 
-D3 se distribuye con licencia ISC (`lib/d3-LICENSE`). Las fuentes Big Shoulders Display y Archivo usan la SIL Open Font License.
+D3 se distribuye con licencia ISC (`lib/d3-LICENSE`). La fuente Big Shoulders Display usa la SIL Open Font License.
