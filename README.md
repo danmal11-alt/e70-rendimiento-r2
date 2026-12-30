@@ -9,7 +9,11 @@ Gráficas y datos de los miembros de la alianza en los periodos R2.1, R2.2 y R2.
 - `index.html`: la página con las gráficas. Elige tu nombre en «Trayectoria de un jugador».
 - `datos/datos.csv`: una fila por jugador y periodo, para abrir en Excel o Google Sheets.
 - `datos/datos.json`: los mismos datos, como los lee la página.
-- `lib/`: D3 y el código que carga los datos.
+- `lib/`: D3, el código que carga los datos y las traducciones (`i18n.js`).
+
+## Idiomas
+
+Español, inglés, francés, portugués y chino simplificado. La página usa el idioma del navegador y se puede cambiar arriba a la derecha. Para compartirla en un idioma, agrega `?lang=en`, `es`, `fr`, `pt` o `zh` al enlace.
 
 ## Variables
 
